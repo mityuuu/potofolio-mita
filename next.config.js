@@ -1,7 +1,9 @@
 const path = require('path')
 
 const isGithubActions = process.env.GITHUB_ACTIONS === 'true'
-const repo = 'portofolio-mita'
+const repo = process.env.GITHUB_REPOSITORY
+  ? process.env.GITHUB_REPOSITORY.split('/')[1]
+  : 'potofolio-mita'
 
 module.exports = {
   output: 'export',
