@@ -14,5 +14,5 @@ export const personalData = {
   instagram: 'https://www.instagram.com/mitamrjni__?hvrq=MWJ4czBwa2dkcWtxZA%3D%3D&utm_source=qr',
   tiktok: 'https://www.tiktok.com/',
   devUsername: "",
-  resume: "https://drive.google.com/"
+  resume: "https://drive.google.com/file/d/1HsrKRKCHV-cljG_NRWnYcmP5YQdNSybR/view?usp=drive_link"
 }
