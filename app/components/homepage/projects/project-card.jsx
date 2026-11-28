@@ -14,7 +14,7 @@ function ProjectCard({ project }) {
 
       {/* Header */}
       <div className="px-4 lg:px-8 py-4 lg:py-5 flex items-center gap-3">
-        <span className="text-pink-500">
+        <span className="text-pink-500 shrink-0">
           <FaStethoscope size={18} />
         </span>
         <p className="text-[#16f2b3] text-base lg:text-xl font-semibold">

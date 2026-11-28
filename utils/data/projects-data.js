@@ -1,9 +1,9 @@
 export const projectsData = [
     {
         id: 1,
-        name: 'Karya Tulis Ilmiah (KTI)',
-        description: "Menyusun Karya Tulis Ilmiah sebagai syarat kelulusan program Diploma III Kebidanan di Politeknik Cendrawasih Palu. KTI berfokus pada asuhan kebidanan komprehensif dengan menggunakan pendekatan manajemen kebidanan 7 langkah Varney dan didokumentasikan dalam bentuk SOAP.",
-        tools: ['Manajemen Kebidanan', 'SOAP', '7 Langkah Varney', 'Penelitian Kualitatif', 'Microsoft Word', 'SPSS'],
+        name: 'KTI: Pendidikan Kesehatan Melalui Media Video Terhadap Pengetahuan Ibu Tentang Manajemen ASI Perah di Wilayah Kerja Puskesmas Nosarara Kota Palu',
+        description: "Menyusun Karya Tulis Ilmiah sebagai syarat kelulusan program Diploma III Kebidanan di Politeknik Cendrawasih Palu. Penelitian ini berfokus pada pendidikan kesehatan menggunakan media video terhadap pengetahuan ibu mengenai manajemen ASI perah di wilayah kerja Puskesmas Nosarara Kota Palu.",
+        tools: ['Pendidikan Kesehatan', 'Media Video', 'Manajemen ASI Perah', 'Promosi Kesehatan', 'Microsoft Word', 'SPSS'],
         role: 'Penulis & Peneliti',
         code: '',
         demo: '',

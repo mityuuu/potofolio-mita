@@ -9,12 +9,12 @@ export const educations = [
     id: 2,
     title: "Sekolah Menengah Atas (SMA)",
     duration: "2019 - 2022",
-    institution: "SMA – Palu, Sulawesi Tengah",
+    institution: "SMA Negeri 3 Palu",
   },
   {
     id: 3,
     title: "Sekolah Menengah Pertama (SMP)",
     duration: "2016 - 2019",
-    institution: "SMP – Palu, Sulawesi Tengah",
+    institution: "SMP BK Palu",
   }
 ]
